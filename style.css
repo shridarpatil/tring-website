@@ -88,7 +88,7 @@ h2 { font-family: var(--serif); font-weight: 400; font-size: 42px; line-height: 
 .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: rgba(244,241,234,.1); border: 1px solid rgba(244,241,234,.1); border-radius: 18px; overflow: hidden; }
 .feat { background: var(--ink); padding: 30px; }
 .feat.wide { grid-column: 1 / -1; }
-.icon { width: 40px; height: 40px; border-radius: 11px; background: rgba(127,216,184,.14); display: flex; align-items: center; justify-content: center; margin-bottom: 18px; font-size: 19px; }
+.icon { width: 40px; height: 40px; border-radius: 11px; background: rgba(127,216,184,.14); display: flex; align-items: center; justify-content: center; margin-bottom: 18px; color: var(--mint); }
 .feat h3 { font-size: 18px; font-weight: 700; margin: 0 0 9px; }
 .feat p { font-size: 14.5px; line-height: 1.6; color: #a9b4ad; margin: 0; }
 
